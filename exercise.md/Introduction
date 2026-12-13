@@ -1,0 +1,32 @@
+# Test Document for Git
+
+This file is for **testing** commits, diffs and Markdown rendering.
+
+## Overview
+
+- Purpose: check the Git workflow end to end
+- Author: Test User
+- Status: *Draft*
+
+## Checklist
+
+- [x] Create repository
+- [ ] Add this file
+- [ ] Commit and push changes
+
+## Sample Table
+
+| Feature  | Status   | Owner |
+|----------|----------|-------|
+| Login    | Done     | Alex  |
+| Search   | Pending  | Sam   |
+
+## Code Example
+
+```python
+print("Hello, Git!")
+```
+
+> Note: Edit any line above to test how diffs show up.
+
+Last updated: 2026-12-13
